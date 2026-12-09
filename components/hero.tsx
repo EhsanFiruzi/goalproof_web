@@ -5,7 +5,7 @@ import type { Dictionary } from "@/lib/i18n/types";
 import { SCREENSHOTS, SCREENSHOT_SIZE } from "@/lib/site";
 import { Eyebrow } from "./eyebrow";
 import { HorizonBloom } from "./horizon-bloom";
-import { MyketButton } from "./myket-button";
+import { DownloadButtons } from "./download-buttons";
 
 export function Hero({ locale, d }: { locale: Locale; d: Dictionary }) {
   return (
@@ -34,7 +34,7 @@ export function Hero({ locale, d }: { locale: Locale; d: Dictionary }) {
           <div className="animate-rise mt-8 flex flex-col items-center gap-3 [animation-delay:240ms] lg:items-start">
             <p className="text-sm font-bold text-white/90">{d.hero.ctaLabel}</p>
             <div className="flex flex-wrap items-center justify-center gap-3 lg:justify-start">
-              <MyketButton locale={locale} placement="hero" label={d.common.downloadLabel} alt={d.common.downloadAlt} />
+              <DownloadButtons locale={locale} d={d} placement="hero" className="justify-center lg:justify-start" />
               <a
                 href="#features"
                 className="inline-flex min-h-12 items-center gap-2 rounded-full border border-line bg-card/60 px-6 text-sm font-medium transition hover:border-brand"

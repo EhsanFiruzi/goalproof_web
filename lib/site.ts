@@ -49,6 +49,7 @@ export const SITE = {
   home: `${origin}${BASE_PATH}`,
   packageId: "ir.ehsan.goalproof",
   myket: "https://myket.ir/app/ir.ehsan.goalproof",
+  bazaar: "https://cafebazaar.ir/app/ir.ehsan.goalproof",
   myketDev: "https://myket.ir/developer/dev-105207",
   bazaarDev: "https://cafebazaar.ir/developer/045014426640",
   email: "ijaeyung1286@gmail.com",

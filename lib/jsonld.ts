@@ -25,6 +25,7 @@ export function buildJsonLd(locale: Locale, d: Dictionary) {
         applicationCategory: "LifestyleApplication",
         downloadUrl: SITE.myket,
         installUrl: SITE.myket,
+        sameAs: [SITE.myket, SITE.bazaar],
         inLanguage: locale,
         // src اسکرین‌شات‌ها از قبل basePath دارد؛ فقط origin اضافه می‌شود
         screenshot: SCREENSHOTS.slice(0, 5).map((s) => `${SITE.url}${s.src}`),

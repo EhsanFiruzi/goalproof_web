@@ -2,7 +2,7 @@ import type { Locale } from "@/lib/i18n/config";
 import type { Dictionary } from "@/lib/i18n/types";
 import { Eyebrow } from "./eyebrow";
 import { GalaxyBackdrop } from "./galaxy-backdrop";
-import { MyketButton } from "./myket-button";
+import { DownloadButtons } from "./download-buttons";
 
 export function FinalCta({ locale, d }: { locale: Locale; d: Dictionary }) {
   return (
@@ -21,7 +21,7 @@ export function FinalCta({ locale, d }: { locale: Locale; d: Dictionary }) {
           className="flex flex-col items-start gap-3 md:items-end"
         >
           <p className="text-sm text-muted">{d.cta.availableOn}</p>
-          <MyketButton locale={locale} placement="final" label={d.common.downloadLabel} alt={d.common.downloadAlt} />
+          <DownloadButtons locale={locale} d={d} placement="final" className="md:justify-end" />
         </div>
       </div>
     </section>

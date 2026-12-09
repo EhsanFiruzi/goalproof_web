@@ -10,9 +10,11 @@ export interface BadgeItem {
 export interface Dictionary {
   meta: { title: string; description: string; keywords: string[]; ogAlt: string };
   nav: { features: string; screens: string; badges: string; themes: string; faq: string; menuLabel: string };
-  common: {
+    common: {
     downloadLabel: string;
     downloadAlt: string;
+    bazaarLabel: string;
+    bazaarAlt: string;
     headerCta: string;
     menu: string;
     otherLangLabel: string;

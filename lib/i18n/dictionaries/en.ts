@@ -4,14 +4,16 @@ export const en: Dictionary = {
   meta: {
     title: "GoalProof – Track Goals & Daily Progress, Earn Medals",
     description:
-      "GoalProof is an Android app for tracking goals and daily progress. Follow your consistency and earn medals at key milestones. Get it on Myket.",
-    keywords: ["GoalProof", "goal tracker app", "daily progress tracker", "consistency", "medals", "Android app", "Myket"],
+      "GoalProof is an Android app for tracking goals and daily progress. Follow your consistency and earn medals at key milestones. Get it on Myket or Cafe Bazaar.",
+    keywords: ["GoalProof", "goal tracker app", "daily progress tracker", "consistency", "medals", "Android app", "Myket", "Cafe Bazaar"],
     ogAlt: "GoalProof – track goals and daily progress, earn medals",
   },
   nav: { features: "Features", screens: "Screenshots", badges: "Medals", themes: "Themes", faq: "FAQ", menuLabel: "Page sections" },
   common: {
     downloadLabel: "Get GoalProof on Myket",
     downloadAlt: "Get it on Myket",
+    bazaarLabel: "Get GoalProof on Cafe Bazaar",
+    bazaarAlt: "Get it on Cafe Bazaar",
     headerCta: "Download",
     menu: "Toggle menu",
     otherLangLabel: "فارسی",
@@ -23,14 +25,14 @@ export const en: Dictionary = {
     highlight: "and watch your progress.",
     subtitle:
       "Create goals, log your daily progress and earn medals at the milestones that matter. Even after a break, you can pick up again.",
-    ctaLabel: "Get it free on Myket",
+    ctaLabel: "Get it free",
     secondary: "Learn more",
-    note: "Android only · available on Myket",
+    note: "Android only · available on Myket and Cafe Bazaar",
   },
   trust: {
     label: "App info",
     items: [
-      { icon: "android", text: "Android app, available on Myket" },
+      { icon: "android", text: "Android app, on Myket and Cafe Bazaar" },
       { icon: "track", text: "Goals and daily progress tracking" },
       { icon: "palette", text: "19 color palettes" },
       { icon: "gold", text: "Optional Gold (in-app purchase)" },
@@ -112,15 +114,20 @@ export const en: Dictionary = {
     subtitle: "Short, direct answers.",
     items: [
       { q: "What is GoalProof?", a: "GoalProof is an Android app for tracking goals and daily progress. You follow your consistency and earn medals at key milestones." },
-      { q: "Is GoalProof free to install?", a: "Yes, you can get GoalProof for free on Myket. Gold is an optional in-app purchase made through Myket." },
+      { q: "Is GoalProof free to install?", a: "Yes, you can get GoalProof for free on Myket or Cafe Bazaar. Gold is an optional in-app purchase made through the store you installed from." },
       { q: "Which features require Gold?", a: "Gold is optional and the step medals are free. For example, the Comeback, Morning Person, Night Owl and Premium medals are Gold-only, and the free version limits how many goals you can have. See the Gold screen inside the app for the exact, current list." },
-      { q: "Which devices does GoalProof support?", a: "GoalProof is built for Android phones and is available on Myket." },
+      { q: "Which devices does GoalProof support?", a: "GoalProof is built for Android phones and is available on Myket and Cafe Bazaar." },
       { q: "What is a streak in GoalProof?", a: "A streak is the number of consecutive days you have logged progress in the app. Reaching 3, 7, 14 and 30 days unlocks consistency medals." },
       { q: "How do I unlock medals?", a: "Each medal unlocks on a specific event, such as creating your first goal, finishing a goal, reaching a streak milestone or returning after a break. Some medals are Gold-only." },
       { q: "How do I contact support?", a: "Send feedback, suggestions or problems to ijaeyung1286@gmail.com." },
     ],
   },
-  cta: { eyebrow: "Ready?", availableOn: "Available on", title: "Take your first step today", subtitle: "Get GoalProof on Myket and create your first goal." },
+  cta: {
+    eyebrow: "Ready?",
+    availableOn: "Available on Myket and Cafe Bazaar",
+    title: "Take your first step today",
+    subtitle: "Get GoalProof on Myket or Cafe Bazaar and create your first goal.",
+  },
   footer: {
     tagline: "Track goals and daily progress, with medals for key milestones.",
     moreApps: "More apps",
