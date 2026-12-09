@@ -6,6 +6,9 @@ const nextConfig: NextConfig = {
   images: { unoptimized: true },
   // خالی برای username.github.io یا دامنه‌ی اختصاصی؛ "/repo" برای ریپوی پروژه‌ای
   basePath: process.env.NEXT_PUBLIC_BASE_PATH || undefined,
+  experimental: {
+  agentUpgrade: "security",
+},
 };
 
 export default nextConfig;
